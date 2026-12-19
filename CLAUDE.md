@@ -2,7 +2,7 @@
 
 Bootstrap delgado para Claude Code (y runtimes con compat CLAUDE.md).
 
-- **Doctrina canónica del repo:** [AGENTS.md](./AGENTS.md) — léelo primero.
+- **Doctrina canónica del repo:** @AGENTS.md
 - **Estilo host (si estás bajo ~/projects):** español; útil y directo; sin secretos en transcripts.
 - **Skills de misión:** `.agents/skills/` (y `.claude/skills/` si hay symlinks del init).
 - **Skills de oficio:** `~/.claude/skills` → suelen ser symlinks a `~/.agents/skills`.
